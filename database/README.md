@@ -1,6 +1,6 @@
 ## SeniorCare – Database Setup
 
-Database:* MySQL  
+Database: MySQL  
 Database Name: Aayu_SeniorCare_db
 
 ### Setup Instructions
