@@ -1,0 +1,13 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{background:#FAFAF7;color:#1F2428;font-family:Nunito,'Noto Sans Devanagari',sans-serif}
+.card{@apply bg-white rounded-2xl p-7 border border-gray-100;box-shadow:0 8px 28px rgba(11,93,104,.07)}
+.btn{@apply inline-flex items-center justify-center min-h-[50px] px-6 rounded-[10px] font-bold transition-colors}
+.btn-orange{@apply btn bg-orange text-white hover:bg-[#e07b1f]}
+.btn-teal{@apply btn bg-teal text-white hover:bg-teal-dark}
+.btn-outline{@apply btn bg-white border-2 border-teal text-teal hover:bg-ice}
+.btn-red-outline{@apply btn bg-white border-2 border-red-300 text-red-600 hover:bg-red-50}
+.input{@apply w-full min-h-[54px] rounded-[10px] border-[1.5px] border-gray-300 px-4 bg-white outline-none focus:border-teal}
+.label{@apply block font-extrabold mb-2}
+.pill{@apply inline-flex px-3 py-1 rounded-full text-xs font-extrabold}
+
+input[type="password"]::-ms-reveal,input[type="password"]::-ms-clear{display:none}
