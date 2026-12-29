@@ -1,0 +1,26 @@
+# Dependencies and build output
+node_modules/
+dist/
+target/
+build/
+out/
+
+# Environment and secrets - NEVER push these
+.env
+.env.*
+!.env.example
+application-local.yaml
+application-local.yml
+*.dump
+Dump*.sql
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
